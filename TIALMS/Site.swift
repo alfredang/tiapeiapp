@@ -19,6 +19,7 @@ enum Site {
         return URL(string: "https://www.tertiaryinfotech.edu.sg")!
     }
     static var portalURL: URL { baseURL.appendingPathComponent("learnerlogin") }
-    static var privacyURL: URL { baseURL.appendingPathComponent("privacy") }
-    static var termsURL: URL { baseURL.appendingPathComponent("terms") }
+    /// The company's privacy and terms pages, the same for every app of the group.
+    static let privacyURL = URL(string: "https://www.tertiaryinfotech.com/privacy")!
+    static let termsURL = URL(string: "https://www.tertiaryinfotech.com/terms")!
 }

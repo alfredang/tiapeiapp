@@ -14,13 +14,32 @@
 		591CDAE47240C586272C6663 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5950722DF1B5DA12DC985838 /* Models.swift */; };
 		5F52CD26380830E7AAE922FA /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AEC36B58EA5C0C034BFAF82 /* CalendarView.swift */; };
 		A1988E10AD2ED9093419E634 /* Site.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AF7811E23CD306D15DA1F1C /* Site.swift */; };
+		AA848B5A41C34E150D842208 /* SignInUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2CA7910652BE31C853D9624 /* SignInUITests.swift */; };
 		CAF050C7E3108DB7EC6EC174 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2B71CD73023D93D97765297 /* HomeView.swift */; };
 		EAE04BEB2962A02968FCF339 /* CertificatesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B82F8027C0C2CA4FBF1B7634 /* CertificatesView.swift */; };
 		ED791B57AA84298A11EDD2CB /* SignInView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 849D446885A0C6F8DB926DB5 /* SignInView.swift */; };
 		F5AA300F6798011FFDF15D2D /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E78285018142A4D91549B5C /* Theme.swift */; };
 		FDDF7A4E09498A8D6796C51A /* AccountView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E04293952248BC6716C474AF /* AccountView.swift */; };
+		FE21435002159DC803D5B639 /* TIALMSTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD422B346A8D5FD0EFB591E0 /* TIALMSTests.swift */; };
 		FF42F72BDFBB83967A5D7292 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B944DDBE8801BD2513F5BC9C /* Assets.xcassets */; };
 /* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		56EBBE6156D33F68ACE4AA03 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3E65C5ED9AADAD1B1D3DC795 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6953160EB6A0B2E082E8A770;
+			remoteInfo = TIALMS;
+		};
+		58E821AFA88F8A40F0247D69 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3E65C5ED9AADAD1B1D3DC795 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6953160EB6A0B2E082E8A770;
+			remoteInfo = TIALMS;
+		};
+/* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
 		0AF7811E23CD306D15DA1F1C /* Site.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Site.swift; sourceTree = "<group>"; };
@@ -32,11 +51,15 @@
 		849D446885A0C6F8DB926DB5 /* SignInView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignInView.swift; sourceTree = "<group>"; };
 		862C84E3975CA656BCD72E94 /* TIALMS.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = TIALMS.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		9AEC36B58EA5C0C034BFAF82 /* CalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarView.swift; sourceTree = "<group>"; };
+		A2CA7910652BE31C853D9624 /* SignInUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignInUITests.swift; sourceTree = "<group>"; };
 		B82F8027C0C2CA4FBF1B7634 /* CertificatesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CertificatesView.swift; sourceTree = "<group>"; };
 		B944DDBE8801BD2513F5BC9C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BD422B346A8D5FD0EFB591E0 /* TIALMSTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TIALMSTests.swift; sourceTree = "<group>"; };
 		CCAE1B4036B764F871460F62 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		D2B71CD73023D93D97765297 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
 		E04293952248BC6716C474AF /* AccountView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountView.swift; sourceTree = "<group>"; };
+		E4D3EADAB0E8B29F672FEDC8 /* TIALMSTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = TIALMSTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E57310CC19208E11872430D3 /* TIALMSUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = TIALMSUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		E64B8ED0579034B0845D7FD1 /* API.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = API.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -45,6 +68,8 @@
 			isa = PBXGroup;
 			children = (
 				6FC37F9DFEBEA108694D7D2E /* TIALMS */,
+				F0D84748B3E0456A0E5B07B2 /* TIALMSTests */,
+				B2CA02B76766B22E8097C75D /* TIALMSUITests */,
 				4AF38CBDC037FDC5EF08E31C /* Products */,
 			);
 			sourceTree = "<group>";
@@ -53,6 +78,8 @@
 			isa = PBXGroup;
 			children = (
 				862C84E3975CA656BCD72E94 /* TIALMS.app */,
+				E4D3EADAB0E8B29F672FEDC8 /* TIALMSTests.xctest */,
+				E57310CC19208E11872430D3 /* TIALMSUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -78,9 +105,43 @@
 			path = TIALMS;
 			sourceTree = "<group>";
 		};
+		B2CA02B76766B22E8097C75D /* TIALMSUITests */ = {
+			isa = PBXGroup;
+			children = (
+				A2CA7910652BE31C853D9624 /* SignInUITests.swift */,
+			);
+			path = TIALMSUITests;
+			sourceTree = "<group>";
+		};
+		F0D84748B3E0456A0E5B07B2 /* TIALMSTests */ = {
+			isa = PBXGroup;
+			children = (
+				BD422B346A8D5FD0EFB591E0 /* TIALMSTests.swift */,
+			);
+			path = TIALMSTests;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		1510852003CA3A336A361F0F /* TIALMSTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FA266DEB9C90A283EAB59E7E /* Build configuration list for PBXNativeTarget "TIALMSTests" */;
+			buildPhases = (
+				0C66A4F07CD9572F7CF0E12D /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				08BE842463F1B208DEC7DBE6 /* PBXTargetDependency */,
+			);
+			name = TIALMSTests;
+			packageProductDependencies = (
+			);
+			productName = TIALMSTests;
+			productReference = E4D3EADAB0E8B29F672FEDC8 /* TIALMSTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 		6953160EB6A0B2E082E8A770 /* TIALMS */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = A919A0C09535A8FE96749B47 /* Build configuration list for PBXNativeTarget "TIALMS" */;
@@ -99,6 +160,24 @@
 			productReference = 862C84E3975CA656BCD72E94 /* TIALMS.app */;
 			productType = "com.apple.product-type.application";
 		};
+		D5ABD363BC12D0A89AE1F192 /* TIALMSUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7E946EDA70E05BD85D634C49 /* Build configuration list for PBXNativeTarget "TIALMSUITests" */;
+			buildPhases = (
+				32911EEDF13CB6CB66DE8BAF /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0427712594FF25AFEF0DEAEF /* PBXTargetDependency */,
+			);
+			name = TIALMSUITests;
+			packageProductDependencies = (
+			);
+			productName = TIALMSUITests;
+			productReference = E57310CC19208E11872430D3 /* TIALMSUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -108,8 +187,15 @@
 				BuildIndependentTargetsInParallel = YES;
 				LastUpgradeCheck = 1430;
 				TargetAttributes = {
+					1510852003CA3A336A361F0F = {
+						DevelopmentTeam = GU9WTSTX9M;
+					};
 					6953160EB6A0B2E082E8A770 = {
 						DevelopmentTeam = GU9WTSTX9M;
+					};
+					D5ABD363BC12D0A89AE1F192 = {
+						DevelopmentTeam = GU9WTSTX9M;
+						TestTargetID = 6953160EB6A0B2E082E8A770;
 					};
 				};
 			};
@@ -128,6 +214,8 @@
 			projectRoot = "";
 			targets = (
 				6953160EB6A0B2E082E8A770 /* TIALMS */,
+				1510852003CA3A336A361F0F /* TIALMSTests */,
+				D5ABD363BC12D0A89AE1F192 /* TIALMSUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -145,6 +233,22 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		0C66A4F07CD9572F7CF0E12D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FE21435002159DC803D5B639 /* TIALMSTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		32911EEDF13CB6CB66DE8BAF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA848B5A41C34E150D842208 /* SignInUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		EB55B5E09DD6811A7C8FAFFE /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -165,7 +269,37 @@
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		0427712594FF25AFEF0DEAEF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6953160EB6A0B2E082E8A770 /* TIALMS */;
+			targetProxy = 58E821AFA88F8A40F0247D69 /* PBXContainerItemProxy */;
+		};
+		08BE842463F1B208DEC7DBE6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6953160EB6A0B2E082E8A770 /* TIALMS */;
+			targetProxy = 56EBBE6156D33F68ACE4AA03 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		0271860D5E5EC15202691D5B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tertiaryinfotech.tiapeiapp.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TIA LMS.app/TIA LMS";
+			};
+			name = Debug;
+		};
 		2E796203FCF28BF9EE395533 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -181,6 +315,57 @@
 				PRODUCT_NAME = "TIA LMS";
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		3A40A7B67E8C5A5ED75C4CED /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tertiaryinfotech.tiapeiapp.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TIALMS;
+			};
+			name = Debug;
+		};
+		50513735F450A6D67D3EBBB8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tertiaryinfotech.tiapeiapp.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TIALMS;
+			};
+			name = Release;
+		};
+		93479314C67DCE5623D10FA0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tertiaryinfotech.tiapeiapp.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TIA LMS.app/TIA LMS";
 			};
 			name = Release;
 		};
@@ -330,6 +515,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		7E946EDA70E05BD85D634C49 /* Build configuration list for PBXNativeTarget "TIALMSUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3A40A7B67E8C5A5ED75C4CED /* Debug */,
+				50513735F450A6D67D3EBBB8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
 		A919A0C09535A8FE96749B47 /* Build configuration list for PBXNativeTarget "TIALMS" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -344,6 +538,15 @@
 			buildConfigurations = (
 				93702B4C9F277529B136ED99 /* Debug */,
 				ED065C791A11D6E617A0A390 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FA266DEB9C90A283EAB59E7E /* Build configuration list for PBXNativeTarget "TIALMSTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0271860D5E5EC15202691D5B /* Debug */,
+				93479314C67DCE5623D10FA0 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;

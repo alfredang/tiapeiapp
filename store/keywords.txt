@@ -1,0 +1,1 @@
+LMS,class,timetable,attendance,certificate,student,teacher,course,calendar,academy,Singapore,PEI

@@ -1,0 +1,17 @@
+TIA LMS is the learning app for students and teachers of Tertiary Infotech Academy, a private education institution in Singapore.
+
+Sign in with the email your academy account uses. We send a 6-digit code to that email; there is no password to remember.
+
+WHAT YOU CAN DO
+- See this week's class sessions as soon as you open the app.
+- Follow each class module by module: sessions held, your attendance and your assessment results.
+- Open the full timetable of a class, with the date and time of every session in Singapore time.
+- Join a live online class with one tap.
+- Read notices from the academy and your teacher.
+- Open the courseware of your course.
+- See all your sessions in one calendar.
+- View the certificates you have earned, module by module, and the final certificate.
+- Teachers can switch between their teacher view and their student view.
+
+WHO IT IS FOR
+The app is for enrolled students and for teachers of Tertiary Infotech Academy. Accounts are created by the academy when you enrol; the app does not create accounts. To find out about our courses, visit www.tertiaryinfotech.edu.sg.

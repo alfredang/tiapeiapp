@@ -36,3 +36,42 @@ targets:
           UIApplicationSupportsMultipleScenes: false
         UISupportedInterfaceOrientations:
           - UIInterfaceOrientationPortrait
+  TIALMSTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: TIALMSTests
+    dependencies:
+      - target: TIALMS
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.tertiaryinfotech.tiapeiapp.tests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/TIA LMS.app/TIA LMS"
+        BUNDLE_LOADER: "$(TEST_HOST)"
+  TIALMSUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: TIALMSUITests
+    dependencies:
+      - target: TIALMS
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.tertiaryinfotech.tiapeiapp.uitests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: TIALMS
+schemes:
+  TIALMS:
+    build:
+      targets:
+        TIALMS: all
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - TIALMSTests
+        - TIALMSUITests
+    archive:
+      config: Release

@@ -49,6 +49,19 @@ With `simctl launch`, prefix each with `SIMCTL_CHILD_`.
 
 ## Privacy
 
-The app stores only the sign-in token (Keychain) and the chosen view on the device. It has no analytics, advertising or tracking. Privacy policy: https://www.tertiaryinfotech.edu.sg/privacy
+The app stores only the sign-in token (Keychain) and the chosen view on the device. It has no analytics, advertising or tracking. Privacy policy: https://www.tertiaryinfotech.com/privacy · Terms: https://www.tertiaryinfotech.com/terms
 
 © 2026 Tertiary Infotech Academy Pte Ltd
+
+## Tests
+
+```bash
+xcodegen generate
+xcodebuild test -project TIALMS.xcodeproj -scheme TIALMS -destination 'platform=iOS Simulator,name=TIA LMS iPhone 17 Pro'
+```
+
+Run tests with normal signing: an unsigned build (`CODE_SIGNING_ALLOWED=NO`) cannot write the Keychain, so sign-in fails. The UI tests sign in with the App Review demo account, read from `TEST_RUNNER_TIA_REVIEW_EMAIL` and `TEST_RUNNER_TIA_REVIEW_CODE`; without them they are skipped.
+
+## Release
+
+Version 1.0 (1) was submitted to App Review on 8 Dec 2026 (App Store Connect app 6844413481). Store text and screenshots are in `store/`; release notes in `CHANGELOG.md`. Archive with the `TIA LMS App Store` profile and export with `ExportOptions.plist`. API keys and the demo account live in `.env`, which is not committed.
