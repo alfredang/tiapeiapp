@@ -5,10 +5,10 @@ Steps: open the app, type the email, tap "Email me a code", type the 6-digit cod
 The account is a student of the demo class C900001 and also its teacher. Account tab > "View as" > "Teacher" or "Student" switches between the two account types.
 
 1. SCREEN RECORDING
-Attached: a recording made on a physical iPhone 18 Pro running iOS 27.2.1. It starts at app launch and shows sign-in, both views and sign-out.
+Attached: a recording made on a physical iPhone 18 Pro running iOS 27.2.1. It starts at app launch and shows sign-in, both views and sign-out. It was made on build 1; build 2 changes only the app's name, from TIA LMS to TIA PEI LMS (home screen, sign-in screen and App Store).
 
 2. PURPOSE AND AUDIENCE
-TIA LMS is the learning app of Tertiary Infotech Academy Pte Ltd (UEN 201200696W), a Private Education Institution in Singapore. Its courses are open to the public, and anyone can apply at www.tertiaryinfotech.edu.sg. The app is for the academy's enrolled students and its teachers. Students follow part-time Advanced Certificate courses taught in live online or in-person evening classes over several months. The app shows them, in one place, when the next class is, joins the live class in one tap, tracks progress module by module, and opens their certificates. Teachers see the same information for the classes they teach.
+TIA PEI LMS is the learning app of Tertiary Infotech Academy Pte Ltd (UEN 201200696W), a Private Education Institution in Singapore. Its courses are open to the public, and anyone can apply at www.tertiaryinfotech.edu.sg. The app is for the academy's enrolled students and its teachers. Students follow part-time Advanced Certificate courses taught in live online or in-person evening classes over several months. The app shows them, in one place, when the next class is, joins the live class in one tap, tracks progress module by module, and opens their certificates. Teachers see the same information for the classes they teach.
 
 3. HOW TO USE THE MAIN FEATURES
 - Home: this week's sessions and "My classes". Tap the class card to open it.

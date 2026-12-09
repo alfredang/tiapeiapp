@@ -24,15 +24,26 @@ final class ReviewWalkthroughUITests: XCTestCase {
         XCTAssertTrue(emailField.waitForExistence(timeout: 15))
         rest()
         focus(emailField)
-        emailField.typeText(email)
-        rest(1)
-        app.buttons["Email me a code"].tap()
+        // Return ("Go") sends the code: the keyboard's AutoFill suggestion can cover the button.
+        emailField.typeText(email + "\n")
         let codeField = app.textFields["6-digit code"]
+        if !codeField.waitForExistence(timeout: 8) {
+            let send = app.buttons["Email me a code"]
+            if send.isHittable { send.tap() }
+        }
         XCTAssertTrue(codeField.waitForExistence(timeout: 20))
         rest()
         focus(codeField)
         codeField.typeText(code)
         XCTAssertTrue(app.tabBars.firstMatch.waitForExistence(timeout: 30), "Not signed in")
+
+        // The app remembers the last "View as" choice: start the walkthrough in the student view.
+        if !app.tabBars.buttons["Certificates"].waitForExistence(timeout: 5) {
+            tab(app, "Account")
+            let student = segment(app, "Student")
+            if student.waitForExistence(timeout: 5) { student.tap(); rest() }
+            tab(app, "Home")
+        }
 
         // Student view: Home, the class and its four sections.
         let demo = NSPredicate(format: "label CONTAINS[c] 'Demo Class'")
@@ -86,10 +97,7 @@ final class ReviewWalkthroughUITests: XCTestCase {
             XCTAssertTrue(text.waitForExistence(timeout: 10), "No class card. Screen: \(app.debugDescription.prefix(3000))")
             text.tap()
         }
-        if !segment(app, "Overview").waitForExistence(timeout: 20) {
-            try? app.debugDescription.write(toFile: "/private/tmp/claude-501/s/360811657490/scratchpad/walk-screen.txt", atomically: true, encoding: .utf8)
-            XCTFail("Class did not open")
-        }
+        XCTAssertTrue(segment(app, "Overview").waitForExistence(timeout: 20), "Class did not open")
         rest()
         app.swipeUp(); rest(); app.swipeDown(); rest(1)
         for section in ["Timetable", "Notices", "Courseware"] {

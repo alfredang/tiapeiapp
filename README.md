@@ -1,6 +1,6 @@
-# TIA LMS (iOS)
+# TIA PEI LMS (iOS)
 
-The learning app of Tertiary Infotech Academy, a Private Education Institution in Singapore, for its students and teachers. It talks to the academy's LMS at https://www.tertiaryinfotech.edu.sg (`/api/mobile/v1`).
+TIA PEI LMS (called TIA LMS until build 2) is the learning app of Tertiary Infotech Academy, a Private Education Institution in Singapore, for its students and teachers. It talks to the academy's LMS at https://www.tertiaryinfotech.edu.sg (`/api/mobile/v1`).
 
 - **Sign in** with a 6-digit code sent by email (no password). Accounts are created by the academy on enrolment.
 - **Home**: this week's sessions and your classes, each with its progress across the course modules.
@@ -69,6 +69,8 @@ Run tests with normal signing: an unsigned build (`CODE_SIGNING_ALLOWED=NO`) can
 ## Release
 
 Version 1.0 (1) was submitted to App Review on 8 Dec 2026 (App Store Connect app 6844413481). On 8 Dec Apple asked for more information (Guideline 2.1): a screen recording on a physical device, and answers that now live in `store/review_notes.txt` (the App Review notes). The review account `appreview@tertiaryinfotech.com` is a student of the demo class C900001 and also its teacher (ai-pei `src/lib/review-login.ts`), so reviewers can see both views through Account > View as.
+
+On 9 Dec 2026 the app was renamed TIA PEI LMS (home screen, sign-in logo, App Store name) and 1.0 (2) was submitted with the walkthrough recording (iPhone 18 Pro, iOS 27.2.1) attached to the review details through the API (appStoreReviewAttachments) and the answers in `store/review_notes.txt`. Recording on the iPhone used `scripts/record_ios_screen.swift` over USB; the video is cut to start at app launch and checked frame by frame for personal data before it is sent.
 
 Recording the walkthrough on an iPhone (paired over Wi-Fi or cable, unlocked, screen on):
 

@@ -2,7 +2,7 @@ import Foundation
 
 /// The academy site this app talks to (the PEI's LMS, /api/mobile/v1).
 enum Site {
-    static let appName = "TIA LMS"
+    static let appName = "TIA PEI LMS"
     static let academy = "Tertiary Infotech Academy"
     static let legalName = "Tertiary Infotech Academy Pte Ltd"
     static let websiteLabel = "tertiaryinfotech.edu.sg"

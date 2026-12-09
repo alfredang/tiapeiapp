@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.0] - 2026-12-09 · build 2
+
+### Changed
+- The app is now called TIA PEI LMS (home screen, App Store and in the app).
+
 ## [1.0] - 2026-12-08 · build 1
 
 ### Added

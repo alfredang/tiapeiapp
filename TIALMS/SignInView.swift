@@ -22,7 +22,7 @@ struct SignInView: View {
                 VStack(spacing: 24) {
                     VStack(spacing: 6) {
                         Text("TIA").font(.system(size: 56, weight: .heavy)).foregroundStyle(.white)
-                        Text("L M S").font(.title3.weight(.bold)).kerning(4).foregroundStyle(.white.opacity(0.9))
+                        Text("P E I   L M S").font(.title3.weight(.bold)).kerning(4).foregroundStyle(.white.opacity(0.9))
                         Text(Site.academy).font(.subheadline).foregroundStyle(.white.opacity(0.75)).padding(.top, 6)
                     }
                     .padding(.top, 56)
