@@ -32,6 +32,10 @@ Bundle id `com.tertiaryinfotech.tiapeiapp`. The app icon is drawn by `swift scri
 | `TIALMS/SignInView.swift` | Email-code sign-in |
 | `TIALMS/HomeView.swift`, `ClassView.swift`, `CalendarView.swift`, `CertificatesView.swift`, `AccountView.swift` | The screens |
 | `TIALMS/Theme.swift` | Colours and shared views |
+| `TIALMSTests/`, `TIALMSUITests/` | Unit tests; UI tests for sign-in and the App Review walkthrough |
+| `scripts/make_icon.swift` | Draws the app icon |
+| `scripts/record_review_walkthrough.sh`, `scripts/record_ios_screen.swift` | Record the App Review walkthrough on a physical device |
+| `store/` | App Store text, screenshots and the App Review notes (`review_notes.txt`) |
 
 ## Debug hooks (debug builds only)
 
@@ -60,8 +64,18 @@ xcodegen generate
 xcodebuild test -project TIALMS.xcodeproj -scheme TIALMS -destination 'platform=iOS Simulator,name=TIA LMS iPhone 17 Pro'
 ```
 
-Run tests with normal signing: an unsigned build (`CODE_SIGNING_ALLOWED=NO`) cannot write the Keychain, so sign-in fails. The UI tests sign in with the App Review demo account, read from `TEST_RUNNER_TIA_REVIEW_EMAIL` and `TEST_RUNNER_TIA_REVIEW_CODE`; without them they are skipped.
+Run tests with normal signing: an unsigned build (`CODE_SIGNING_ALLOWED=NO`) cannot write the Keychain, so sign-in fails. The UI tests sign in with the App Review demo account, read from `TEST_RUNNER_TIA_REVIEW_EMAIL` and `TEST_RUNNER_TIA_REVIEW_CODE`; without them they are skipped. `ReviewWalkthroughUITests` runs only with `TEST_RUNNER_TIA_WALKTHROUGH=1` (see Release).
 
 ## Release
 
-Version 1.0 (1) was submitted to App Review on 8 Dec 2026 (App Store Connect app 6844413481). Store text and screenshots are in `store/`; release notes in `CHANGELOG.md`. Archive with the `TIA LMS App Store` profile and export with `ExportOptions.plist`. API keys and the demo account live in `.env`, which is not committed.
+Version 1.0 (1) was submitted to App Review on 8 Dec 2026 (App Store Connect app 6844413481). On 8 Dec Apple asked for more information (Guideline 2.1): a screen recording on a physical device, and answers that now live in `store/review_notes.txt` (the App Review notes). The review account `appreview@tertiaryinfotech.com` is a student of the demo class C900001 and also its teacher (ai-pei `src/lib/review-login.ts`), so reviewers can see both views through Account > View as.
+
+Recording the walkthrough on an iPhone (paired over Wi-Fi or cable, unlocked, screen on):
+
+```bash
+xcodebuild build-for-testing -project TIALMS.xcodeproj -scheme TIALMS -destination 'generic/platform=iOS' \
+  -derivedDataPath build/devtest -allowProvisioningUpdates
+scripts/record_review_walkthrough.sh <iphone-udid> build/review-walkthrough.mp4
+```
+
+It runs `ReviewWalkthroughUITests` (launch, sign-in, student view, teacher view, sign-out) while `xcrun devicectl device capture screen-record` records the device's screen. Some devices refuse that capture ("Screen Recording is not supported"); for a device on a USB cable, record with `swift scripts/record_ios_screen.swift <out.mov> "ios device"` instead (QuickTime's capture path; `touch <out.mov>.stop` ends it) and run the test alongside. iPadOS asks for Touch ID ("Enable UI Automation") before a UI test can drive the device; approve it once, or turn on Settings > Developer > Enable UI Automation. The demo sign-in is rate-limited to 5 codes per 10 minutes per IP. Store text and screenshots are in `store/`; release notes in `CHANGELOG.md`. Archive with the `TIA LMS App Store` profile and export with `ExportOptions.plist`. API keys and the demo account live in `.env`, which is not committed.

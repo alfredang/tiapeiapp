@@ -16,6 +16,7 @@
 		A1988E10AD2ED9093419E634 /* Site.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AF7811E23CD306D15DA1F1C /* Site.swift */; };
 		AA848B5A41C34E150D842208 /* SignInUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2CA7910652BE31C853D9624 /* SignInUITests.swift */; };
 		CAF050C7E3108DB7EC6EC174 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2B71CD73023D93D97765297 /* HomeView.swift */; };
+		E270CEC2BD8AB5EC58277556 /* ReviewWalkthroughUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 679E16FE1C09540DBEDBF3BF /* ReviewWalkthroughUITests.swift */; };
 		EAE04BEB2962A02968FCF339 /* CertificatesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B82F8027C0C2CA4FBF1B7634 /* CertificatesView.swift */; };
 		ED791B57AA84298A11EDD2CB /* SignInView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 849D446885A0C6F8DB926DB5 /* SignInView.swift */; };
 		F5AA300F6798011FFDF15D2D /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E78285018142A4D91549B5C /* Theme.swift */; };
@@ -47,6 +48,7 @@
 		0F7F2E23D174D15EC85E017A /* TIALMSApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TIALMSApp.swift; sourceTree = "<group>"; };
 		34F7446E14A2E85837CBA5A8 /* ClassView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassView.swift; sourceTree = "<group>"; };
 		5950722DF1B5DA12DC985838 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		679E16FE1C09540DBEDBF3BF /* ReviewWalkthroughUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewWalkthroughUITests.swift; sourceTree = "<group>"; };
 		7E78285018142A4D91549B5C /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
 		849D446885A0C6F8DB926DB5 /* SignInView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignInView.swift; sourceTree = "<group>"; };
 		862C84E3975CA656BCD72E94 /* TIALMS.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = TIALMS.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -108,6 +110,7 @@
 		B2CA02B76766B22E8097C75D /* TIALMSUITests */ = {
 			isa = PBXGroup;
 			children = (
+				679E16FE1C09540DBEDBF3BF /* ReviewWalkthroughUITests.swift */,
 				A2CA7910652BE31C853D9624 /* SignInUITests.swift */,
 			);
 			path = TIALMSUITests;
@@ -245,6 +248,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E270CEC2BD8AB5EC58277556 /* ReviewWalkthroughUITests.swift in Sources */,
 				AA848B5A41C34E150D842208 /* SignInUITests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

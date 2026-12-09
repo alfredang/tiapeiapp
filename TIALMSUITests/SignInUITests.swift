@@ -15,13 +15,13 @@ final class SignInUITests: XCTestCase {
 
         let emailField = app.textFields["Email address"]
         XCTAssertTrue(emailField.waitForExistence(timeout: 15))
-        emailField.tap()
+        focus(emailField)
         emailField.typeText(email)
         app.buttons["Email me a code"].tap()
 
         let codeField = app.textFields["6-digit code"]
         XCTAssertTrue(codeField.waitForExistence(timeout: 20), "The code step did not appear")
-        codeField.tap()
+        focus(codeField)
         codeField.typeText(code)
 
         // Six digits sign in by themselves; the tab bar means the app is signed in.
@@ -42,5 +42,14 @@ final class SignInUITests: XCTestCase {
         emailField.typeText("nobody-\(Int.random(in: 1000...9999))@example.com")
         app.buttons["Email me a code"].tap()
         XCTAssertFalse(app.textFields["6-digit code"].waitForExistence(timeout: 8), "An unknown email must not reach the code step")
+    }
+
+    /// Tap until the field has keyboard focus (the first tap can land before the field is ready).
+    private func focus(_ field: XCUIElement) {
+        for _ in 0..<5 {
+            field.tap()
+            if (field.value(forKey: "hasKeyboardFocus") as? Bool) == true { return }
+            Thread.sleep(forTimeInterval: 0.5)
+        }
     }
 }

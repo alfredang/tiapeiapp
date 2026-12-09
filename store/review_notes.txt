@@ -1,0 +1,35 @@
+DEMO LOGIN (one account, both account types)
+Email: appreview@tertiaryinfotech.com
+Code: the 6-digit code in the Password field. It is fixed for this account and no email is sent.
+Steps: open the app, type the email, tap "Email me a code", type the 6-digit code. It signs in by itself.
+The account is a student of the demo class C900001 and also its teacher. Account tab > "View as" > "Teacher" or "Student" switches between the two account types.
+
+1. SCREEN RECORDING
+Attached: a recording made on a physical iPhone 18 Pro running iOS 27.2.1. It starts at app launch and shows sign-in, both views and sign-out.
+
+2. PURPOSE AND AUDIENCE
+TIA LMS is the learning app of Tertiary Infotech Academy Pte Ltd (UEN 201200696W), a Private Education Institution in Singapore. Its courses are open to the public, and anyone can apply at www.tertiaryinfotech.edu.sg. The app is for the academy's enrolled students and its teachers. Students follow part-time Advanced Certificate courses taught in live online or in-person evening classes over several months. The app shows them, in one place, when the next class is, joins the live class in one tap, tracks progress module by module, and opens their certificates. Teachers see the same information for the classes they teach.
+
+3. HOW TO USE THE MAIN FEATURES
+- Home: this week's sessions and "My classes". Tap the class card to open it.
+- Class: Overview (module timeline and assessment results), Timetable (every session with attendance), Notices and Courseware. "Join live class" opens the class meeting link.
+- Calendar tab: every upcoming session, in Singapore time.
+- Certificates tab (students): module certificates and the final certificate, once earned. The demo class is in its first module, so this tab shows that none is earned yet.
+- Account tab: profile, the "View as" switch, links to the web portal, contact, privacy policy and terms, and Sign out.
+Accounts are created by the academy on enrolment. The app has no sign-up, so it has no in-app account deletion. A user can ask the academy to delete their account at enquiry@tertiaryinfotech.com.
+The app has no user-generated content: notices and courseware are posted by the academy and its teachers.
+
+4. EXTERNAL SERVICES
+- The academy's own LMS at www.tertiaryinfotech.edu.sg (our server): accounts, classes, timetables, notices, courseware and certificates.
+- Sign-in codes are emailed by that server. There is no third-party sign-in.
+- Live class and WhatsApp group links open in the browser, Google Meet, Zoom or WhatsApp.
+No AI services, payment processors, analytics, advertising or tracking.
+
+5. REGIONS
+The app works the same in every region. It is in English and shows class times in Singapore time.
+
+6. REGULATION
+Tertiary Infotech Academy Pte Ltd is registered with the Committee for Private Education (CPE) as a Private Education Institution (UEN 201200696W). The app shows the academy's own course material and the learner's own records.
+
+7. IN-APP PURCHASE
+None. Nothing is sold in the app and it shows no prices. Course fees for the academy's live, teacher-led classes are agreed and paid under the student contract, outside the app.
