@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.0] - 2026-12-20 · build 3
+
+### Changed
+- The web portal row on the Account tab now reads "Exams, attendance sign-in and your profile".
+
 ## [1.0] - 2026-12-09 · build 2
 
 ### Changed

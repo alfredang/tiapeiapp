@@ -39,7 +39,7 @@ struct AccountView: View {
                 SectionTitle("More")
                 Card(padding: 0) {
                     VStack(spacing: 0) {
-                        row("globe", "Open the web portal", "Exams, attendance sign-in, fees and your profile") { openURL(Site.portalURL) }
+                        row("globe", "Open the web portal", "Exams, attendance sign-in and your profile") { openURL(Site.portalURL) }
                         Divider().overlay(Theme.line)
                         row("envelope", "Contact the academy", Site.email) {
                             if let url = URL(string: "mailto:\(Site.email)") { openURL(url) }
